@@ -1,0 +1,8 @@
+# Orca worktree setup. Runs in each new worktree. .env is copied by .worktreeinclude.
+scripts:
+  setup: |
+    python3 -m venv .venv
+    .venv/bin/pip install --quiet --upgrade pip
+    .venv/bin/pip install --quiet -r requirements.txt
+    echo "Setup done: .venv ready"
+setupAgentStartupPolicy: wait-for-setup

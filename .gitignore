@@ -3,3 +3,6 @@ __pycache__/
 *.pyo
 data/startup_signals.db
 .env
+
+# Python virtualenv (created by Orca worktree setup)
+.venv/
